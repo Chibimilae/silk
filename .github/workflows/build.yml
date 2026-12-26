@@ -20,9 +20,6 @@ jobs:
           set -o pipefail
           chmod +x gradlew
           ./gradlew :silk-all:build -x test --continue --stacktrace 2>&1 | tee build.log
-      - name: Print signatures
-        if: always()
-        run: bash .github/javap.sh >> build.log 2>&1 || true
       - name: Upload the mod
         if: success()
         uses: actions/upload-artifact@v4
@@ -33,9 +30,11 @@ jobs:
         if: always()
         run: |
           cp build.log /tmp/build.log
+          mkdir -p /tmp/jars && cp silk-all/build/libs/silk-all-*.jar /tmp/jars/ 2>/dev/null || true
           git checkout --orphan build-log
           git rm -rfq --cached .
           cp /tmp/build.log build.log
           git add -f build.log
+          if ls /tmp/jars/*.jar >/dev/null 2>&1; then cp /tmp/jars/*.jar . && git add -f *.jar; fi
           git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Log for ${GITHUB_SHA}: ${{ job.status }}"
           git push -qf origin build-log
