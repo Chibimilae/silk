@@ -21,6 +21,7 @@ jobs:
         if: failure()
         run: |
           jar=$(find "$HOME/.gradle" .gradle -name '*.jar' -path '*26.4.1*' 2>/dev/null | while read -r j; do unzip -l "$j" net/minecraft/world/level/block/Block.class >/dev/null 2>&1 && echo "$j" && break; done)
+          unzip -l "$jar" | grep -oE "net/minecraft/[A-Za-z/_]*SoundType[A-Za-z]*\.class" >> build.log || true
           javap -cp "$jar" 'net.minecraft.world.item.Item$Properties' net.minecraft.world.item.component.CookingFuel >> build.log || true
       - name: Save log and jar
         if: always()
