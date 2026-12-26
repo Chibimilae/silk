@@ -10,6 +10,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.StandingAndWallBlockItem;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour.Properties;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.WoodType;
@@ -58,11 +59,11 @@ public final class ModContent {
     }
 
     private static Properties wood(float hardness, float resistance) {
-        return Properties.of().strength(hardness, resistance).sound(SoundType.BAMBOO);
+        return Properties.of().strength(hardness, resistance).sound(BlockSoundSets.BAMBOO);
     }
 
     private static Properties torchProperties() {
-        return Properties.of().noCollision().instabreak().lightLevel(state -> 14).sound(SoundType.BAMBOO).noOcclusion();
+        return Properties.of().noCollision().instabreak().lightLevel(state -> 14).sound(BlockSoundSets.BAMBOO).noOcclusion();
     }
 
     private static Block block(String name, Function<Properties, Block> factory, Properties properties) {
