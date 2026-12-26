@@ -1,0 +1,24 @@
+plugins {
+    id "net.fabricmc.fabric-loom" version "1.19-SNAPSHOT"
+}
+
+group = "dev.wuffs"
+version = "21.1.2+mc26.4.1"
+
+dependencies {
+    minecraft "com.mojang:minecraft:26.4.1"
+    implementation "net.fabricmc:fabric-loader:0.20.1"
+    implementation "net.fabricmc.fabric-api:fabric-api:${fabric_api_version}"
+}
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = "bambooeverything-test"
+        enableClientGameTests = false
+    }
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 25 }
+
+jar { from("LICENSE") }

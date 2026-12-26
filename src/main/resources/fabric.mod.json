@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "bambooeverything",
+  "version": "21.1.2+mc26.4.1",
+  "name": "Bamboo Everything",
+  "description": "All things bamboo",
+  "authors": ["Gaz(Gaz492)"],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/bamboo-everything",
+    "sources": "https://github.com/nanite/Bamboo-Everything"
+  },
+  "license": "LGPL-2.1-only",
+  "icon": "assets/bambooeverything/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.wuffs.BambooEverything"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "26.4.x", "java": ">=25", "fabric-api": "*" }
+}

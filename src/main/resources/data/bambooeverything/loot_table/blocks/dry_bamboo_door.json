@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "bambooeverything:dry_bamboo_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "bambooeverything:dry_bamboo_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "bambooeverything:blocks/dry_bamboo_door"
+}
