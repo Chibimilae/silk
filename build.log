@@ -1,0 +1,174 @@
+Downloading https://services.gradle.org/distributions/gradle-9.8.0-bin.zip
+..............10%..............20%...............30%..............40%...............50%..............60%...............70%..............80%...............90%..............100%
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/home/runner/.gradle/wrapper/dists/gradle-9.8.0-bin/3m7h6ceboy5k31n8kzwzuxssm/gradle-9.8.0/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+
+Welcome to Gradle 9.8.0!
+
+Here are the highlights of this release:
+ - Java 27 support
+ - Maven mirror settings reuse
+ - Linked problem locations in build output
+
+For more details see https://docs.gradle.org/9.8.0/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :buildSrc:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :buildSrc:generateExternalPluginSpecBuilders
+> Task :buildSrc:extractPrecompiledScriptPluginPlugins
+> Task :buildSrc:generateScriptPluginAdapters
+> Task :buildSrc:pluginDescriptors
+> Task :buildSrc:processResources
+> Task :buildSrc:compilePluginsBlocks
+
+> Task :buildSrc:generatePrecompiledScriptPluginAccessors
+Fabric Loom: 1.19.7
+Fabric Loom: 1.19.7
+
+> Task :buildSrc:compileKotlin
+w: file:///home/runner/work/silk/silk/buildSrc/src/main/kotlin/mod-build-script.gradle.kts:68:24 'fun ExtraPropertiesExtension.provideDelegate(receiver: Any?, property: KProperty<*>): MutablePropertyDelegate' is deprecated. Use 'val property = extra[name] as Type' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/buildSrc/src/main/kotlin/mod-build-script.gradle.kts:69:61 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/buildSrc/src/main/kotlin/mod-build-script.gradle.kts:70:37 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/buildSrc/src/main/kotlin/mod-build-script.gradle.kts:71:51 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/buildSrc/src/main/kotlin/mod-build-script.gradle.kts:72:20 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Task :buildSrc:compileJava NO-SOURCE
+> Task :buildSrc:compileGroovy NO-SOURCE
+> Task :buildSrc:classes
+> Task :buildSrc:jar
+
+> Configure project :silk-all
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-all/build.gradle.kts:15:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-all/build.gradle.kts:16:20: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-core
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-core/build.gradle.kts:14:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-core/build.gradle.kts:15:23: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-core/build.gradle.kts:19:22: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-commands
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-commands/build.gradle.kts:17:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-commands/build.gradle.kts:18:22: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-commands/build.gradle.kts:19:19: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-game
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-game/build.gradle.kts:16:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-igui
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-igui/build.gradle.kts:16:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-igui/build.gradle.kts:17:22: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-igui/build.gradle.kts:18:19: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-nbt
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-nbt/build.gradle.kts:14:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-network
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-network/build.gradle.kts:17:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-network/build.gradle.kts:18:22: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-persistence
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-persistence/build.gradle.kts:17:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-persistence/build.gradle.kts:18:22: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-persistence/build.gradle.kts:19:19: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Configure project :silk-testmod
+Fabric Loom: 1.19.7
+w: file:///home/runner/work/silk/silk/silk-testmod/build.gradle.kts:20:16: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-testmod/build.gradle.kts:21:23: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+w: file:///home/runner/work/silk/silk/silk-testmod/build.gradle.kts:25:19: 'fun <T> ExtraPropertiesExtension.invoke(initialValue: T): InitialValueExtraPropertyDelegateProvider<T>' is deprecated. Use 'extra.set(name, value)' instead. See the Gradle 9.6 upgrading guide.
+
+> Task :silk-all:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-commands:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-game:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-igui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-nbt:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-network:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-persistence:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :silk-all:modDotJson
+> Task :silk-all:processResources
+> Task :silk-commands:modDotJson
+> Task :silk-commands:processResources
+> Task :silk-commands:processIncludeJars
+> Task :silk-core:modDotJson
+> Task :silk-core:processResources
+> Task :silk-core:processIncludeJars
+> Task :silk-game:modDotJson
+> Task :silk-game:processResources NO-SOURCE
+> Task :silk-game:processIncludeJars
+> Task :silk-igui:modDotJson
+> Task :silk-igui:processResources
+> Task :silk-igui:processIncludeJars
+> Task :silk-nbt:modDotJson
+> Task :silk-nbt:processResources NO-SOURCE
+> Task :silk-nbt:processIncludeJars
+> Task :silk-network:modDotJson
+> Task :silk-network:processResources
+> Task :silk-network:processIncludeJars
+> Task :silk-persistence:modDotJson
+> Task :silk-persistence:processResources
+> Task :silk-persistence:processIncludeJars
+> Task :silk-all:sourcesJar
+> Task :silk-all:validateAccessWidener NO-SOURCE
+> Task :silk-all:check
+> Task :silk-nbt:compileKotlin
+> Task :silk-nbt:compileJava NO-SOURCE
+> Task :silk-nbt:classes UP-TO-DATE
+> Task :silk-nbt:jar
+> Task :silk-core:compileKotlin
+> Task :silk-core:compileJava
+> Task :silk-network:compileKotlin
+> Task :silk-game:compileKotlin
+> Task :silk-commands:compileKotlin
+> Task :silk-network:compileJava
+> Task :silk-commands:compileJava
+> Task :silk-game:compileJava NO-SOURCE
+> Task :silk-commands:classes
+> Task :silk-core:classes
+> Task :silk-commands:jar
+> Task :silk-igui:compileKotlin
+> Task :silk-core:jar
+> Task :silk-igui:compileJava
+> Task :silk-game:classes UP-TO-DATE
+> Task :silk-igui:classes
+> Task :silk-game:jar
+> Task :silk-network:classes
+> Task :silk-igui:jar
+> Task :silk-network:jar
+> Task :silk-persistence:compileKotlin
+> Task :silk-persistence:compileJava
+> Task :silk-all:compileKotlin NO-SOURCE
+> Task :silk-all:compileJava NO-SOURCE
+> Task :silk-all:classes
+> Task :silk-persistence:classes
+> Task :silk-persistence:jar
+> Task :silk-all:javadoc NO-SOURCE
+> Task :silk-all:processIncludeJars
+> Task :silk-all:javadocJar
+> Task :silk-all:jar
+> Task :silk-all:assemble
+> Task :silk-all:build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798307824321.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/silk/silk/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 39s
+53 actionable tasks: 53 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.0/userguide/configuration_cache_enabling.html
