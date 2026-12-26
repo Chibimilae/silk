@@ -20,6 +20,9 @@ jobs:
           set -o pipefail
           chmod +x gradlew
           ./gradlew :silk-all:build -x test --continue --stacktrace 2>&1 | tee build.log
+      - name: Print signatures
+        if: always()
+        run: bash .github/javap.sh >> build.log 2>&1 || true
       - name: Upload the mod
         if: success()
         uses: actions/upload-artifact@v4

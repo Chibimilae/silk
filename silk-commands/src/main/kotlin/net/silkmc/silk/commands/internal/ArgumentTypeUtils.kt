@@ -45,8 +45,8 @@ object ArgumentTypeUtils {
             ItemInput::class -> ItemArgument.item()
             CompoundTag::class -> CompoundTagArgument.compoundTag()
             Tag::class -> NbtTagArgument.nbtTag()
-            ParticleOptions::class -> ParticleArgument.particle(context)
-            Component::class -> ComponentArgument.textComponent(context)
+            ParticleOptions::class -> ParticleArgument.particle()
+            Component::class -> ComponentArgument.textComponent()
             GameProfileArgument.Result::class -> GameProfileArgument.gameProfile()
 
             // see ResourceArgument

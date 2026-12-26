@@ -58,6 +58,6 @@ object ClientCommandHandler {
     }
 
     private fun <T> inParseContext(source: ClientCommandSourceStack, action: () -> T): T {
-        return CommandBoxAccessor.silkRunWithParseContext(ScopedValue.CallableOp<T, RuntimeException> { action() }, source)
+        return SilkParseContext.run(source) { action() }
     }
 }
