@@ -10,3 +10,5 @@ p -s net.minecraft.world.level.storage.SavedDataStorage net.minecraft.util.dataf
 p -s net.minecraft.server.level.ServerLevel | grep -A1 -E 'getDataStorage|ServerLevel\('
 for c in ServerboundCustomPayloadPacket ClientboundCustomPayloadPacket; do p -c net.minecraft.network.protocol.common.$c | grep 'CustomPacketPayload.codec'; done
 echo CHEST; p -c net.minecraft.world.inventory.ChestMenu | grep -E 'Section|new '
+echo SUGGEST; p net.minecraft.commands.suggestions.SuggestionProviders net.minecraft.commands.suggestions.ServerOnlyCustomSuggestion net.minecraft.commands.suggestions.CustomSuggestion
+p -c -s net.minecraft.commands.suggestions.ServerOnlyCustomSuggestion
