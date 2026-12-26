@@ -12,5 +12,8 @@
     "other.MixinDataFixTypes",
     "other.DimensionDataStorageMixin",
     "world.ServerWorldMixin"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

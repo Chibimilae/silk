@@ -1,7 +1,7 @@
 name: Build for 26.4.1
 on:
   push:
-    branches: [port-26.4.1]
+    branches: [verify-26.4.1]
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,7 +19,7 @@ jobs:
         run: |
           set -o pipefail
           chmod +x gradlew
-          ./gradlew :silk-all:build -x test --continue --stacktrace 2>&1 | tee build.log
+          ./gradlew :silk-all:build :silk-all:test --stacktrace 2>&1 | tee build.log
       - name: Print signatures
         if: always()
         run: bash .github/javap.sh >> build.log 2>&1 || true

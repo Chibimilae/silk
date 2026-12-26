@@ -4,5 +4,8 @@
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "SimpleContainerAccessor"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

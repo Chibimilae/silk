@@ -5,5 +5,8 @@
   "mixins": [
     "MaterialColorAccessor",
     "ServerGamePacketListenerImplMixin"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

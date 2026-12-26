@@ -11,5 +11,8 @@
     "client.ClientSuggestionProviderAccessor",
     "client.MixinClientPacketListener",
     "client.MixinClientCommonPacketListenerImpl"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }

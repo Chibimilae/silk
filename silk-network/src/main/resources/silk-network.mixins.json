@@ -9,5 +9,8 @@
   ],
   "client": [
     "client.MixinClientPacketListener"
-  ]
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
