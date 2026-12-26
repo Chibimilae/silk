@@ -4,10 +4,12 @@
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "MixinCommands",
-    "MixinCommandBox"
+    "MixinCommandBox",
+    "CommandBoxAccessor"
   ],
   "client": [
     "client.ClientSuggestionProviderAccessor",
-    "client.MixinClientPacketListener"
+    "client.MixinClientPacketListener",
+    "client.MixinClientCommonPacketListenerImpl"
   ]
 }

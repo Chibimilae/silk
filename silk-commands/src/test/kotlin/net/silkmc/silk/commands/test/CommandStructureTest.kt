@@ -6,7 +6,7 @@ import io.kotest.core.spec.style.FunSpec
 import io.kotest.matchers.shouldBe
 import io.mockk.mockk
 import net.minecraft.commands.CommandSourceStack
-import net.minecraft.commands.SuggestionContext
+import net.minecraft.commands.suggestions.SuggestionContext
 import net.silkmc.silk.commands.RegistrableCommand
 import net.silkmc.silk.commands.command
 

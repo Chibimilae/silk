@@ -2,15 +2,16 @@ package net.silkmc.silk.commands.internal
 
 import com.mojang.brigadier.CommandDispatcher
 import com.mojang.brigadier.exceptions.CommandSyntaxException
-import com.mojang.brigadier.tree.CommandNode
 import net.fabricmc.api.EnvType
 import net.fabricmc.api.Environment
+import net.minecraft.client.Minecraft
+import net.minecraft.client.multiplayer.ClientPacketListener
 import net.minecraft.client.player.LocalPlayer
 import net.minecraft.commands.CommandBuildContext
-import net.minecraft.commands.SuggestionContext
 import net.minecraft.network.chat.ComponentUtils
 import net.silkmc.silk.commands.ClientCommandSourceStack
 import net.silkmc.silk.commands.event.CommandEvents
+import net.silkmc.silk.commands.mixin.CommandBoxAccessor
 import net.silkmc.silk.commands.sendFailure
 import net.silkmc.silk.core.annotations.InternalSilkApi
 import net.silkmc.silk.core.logging.logWarning
@@ -25,24 +26,27 @@ object ClientCommandHandler {
         currentDispatcher = dispatcher
 
         CommandEvents.registerClient.invoke(CommandEvents.RegisterClientEvent(dispatcher, context))
-        dispatcher.findAmbiguities { _, child, sibling, inputs ->
-            logWarning("Ambiguity between arguments ${dispatcher.getPath(child)} and ${dispatcher.getPath(sibling)} with inputs: $inputs");
+        val source = Minecraft.getInstance().connection?.suggestionsProvider as? ClientCommandSourceStack ?: return
+        inParseContext(source) {
+            dispatcher.findAmbiguities { _, child, sibling, inputs ->
+                logWarning("Ambiguity between arguments ${dispatcher.getPath(child)} and ${dispatcher.getPath(sibling)} with inputs: $inputs")
+            }
         }
     }
 
-    fun applyCommands(dispatcher: CommandDispatcher<SuggestionContext>) {
-        currentDispatcher?.root?.children?.forEach {
-            @Suppress("UNCHECKED_CAST")
-            dispatcher.root.addChild(it as CommandNode<SuggestionContext>)
-        }
+    @Suppress("UNCHECKED_CAST")
+    fun applyCommands(connection: ClientPacketListener) {
+        val box = connection.commandSuggestions() as Any as CommandBoxAccessor<ClientCommandSourceStack>
+        val target = box.silkGetDispatcher()
+        currentDispatcher?.root?.children?.forEach { target.root.addChild(it) }
     }
 
     fun executeCommand(command: String, player: LocalPlayer): Boolean {
         val dispatcher = currentDispatcher ?: return false
-        val source = player.connection.suggestionsProvider
+        val source = player.connection.suggestionsProvider as ClientCommandSourceStack
 
         try {
-            dispatcher.execute(command, source)
+            inParseContext(source) { dispatcher.execute(command, source) }
             return true
         } catch (exc: CommandSyntaxException) {
             if (exc.type == CommandSyntaxException.BUILT_IN_EXCEPTIONS.dispatcherUnknownCommand()) {
@@ -51,5 +55,9 @@ object ClientCommandHandler {
             source.sendFailure(ComponentUtils.fromMessage(exc.rawMessage))
             return true
         }
+    }
+
+    private fun <T> inParseContext(source: ClientCommandSourceStack, action: () -> T): T {
+        return CommandBoxAccessor.silkRunWithParseContext(ScopedValue.CallableOp<T, RuntimeException> { action() }, source)
     }
 }
