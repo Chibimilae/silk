@@ -29,7 +29,7 @@ object ArgumentTypeUtils {
      */
     inline fun <reified T> fromReifiedType(context: CommandBuildContext): ArgumentType<T> {
         val type = when (T::class) {
-            Boolean::class -> BoolArgument.bool()
+            Boolean::class -> BooleanArgument.bool()
             Int::class -> IntegerArgument.integer()
             Long::class -> LongArgument.longArg()
             Float::class -> FloatArgument.floatArg()
@@ -39,10 +39,10 @@ object ArgumentTypeUtils {
             UUID::class -> UuidArgument.uuid()
 
             Coordinates::class -> BlockPosArgument.blockPos()
-            BlockInput::class -> BlockStateArgument.block(context)
+            BlockInput::class -> BlockStateArgument.block()
             ChatFormatting::class -> TeamColorArgument.teamColor()
             Identifier::class -> IdentifierArgument.id()
-            ItemInput::class -> ItemArgument.item(context)
+            ItemInput::class -> ItemArgument.item()
             CompoundTag::class -> CompoundTagArgument.compoundTag()
             Tag::class -> NbtTagArgument.nbtTag()
             ParticleOptions::class -> ParticleArgument.particle(context)
