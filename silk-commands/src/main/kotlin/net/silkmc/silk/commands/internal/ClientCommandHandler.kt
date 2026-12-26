@@ -7,7 +7,7 @@ import net.fabricmc.api.EnvType
 import net.fabricmc.api.Environment
 import net.minecraft.client.player.LocalPlayer
 import net.minecraft.commands.CommandBuildContext
-import net.minecraft.commands.SharedSuggestionProvider
+import net.minecraft.commands.SuggestionContext
 import net.minecraft.network.chat.ComponentUtils
 import net.silkmc.silk.commands.ClientCommandSourceStack
 import net.silkmc.silk.commands.event.CommandEvents
@@ -30,10 +30,10 @@ object ClientCommandHandler {
         }
     }
 
-    fun applyCommands(dispatcher: CommandDispatcher<SharedSuggestionProvider>) {
+    fun applyCommands(dispatcher: CommandDispatcher<SuggestionContext>) {
         currentDispatcher?.root?.children?.forEach {
             @Suppress("UNCHECKED_CAST")
-            dispatcher.root.addChild(it as CommandNode<SharedSuggestionProvider>)
+            dispatcher.root.addChild(it as CommandNode<SuggestionContext>)
         }
     }
 

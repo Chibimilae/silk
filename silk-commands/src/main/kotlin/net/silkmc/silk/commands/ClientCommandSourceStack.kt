@@ -4,12 +4,12 @@ import net.minecraft.ChatFormatting
 import net.minecraft.client.Minecraft
 import net.minecraft.client.multiplayer.ClientLevel
 import net.minecraft.client.multiplayer.ClientPacketListener
-import net.minecraft.client.multiplayer.ClientSuggestionProvider
+import net.minecraft.client.multiplayer.ClientSuggestionContext
 import net.minecraft.client.player.LocalPlayer
 import net.minecraft.network.chat.Component
 import net.silkmc.silk.commands.mixin.client.ClientSuggestionProviderAccessor
 
-typealias ClientCommandSourceStack = ClientSuggestionProvider
+typealias ClientCommandSourceStack = ClientSuggestionContext
 
 val ClientCommandSourceStack.minecraft: Minecraft
     get() = (this as ClientSuggestionProviderAccessor).minecraft

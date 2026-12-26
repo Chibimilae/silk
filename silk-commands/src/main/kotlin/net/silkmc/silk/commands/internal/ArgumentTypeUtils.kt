@@ -1,6 +1,7 @@
 package net.silkmc.silk.commands.internal
 
-import com.mojang.brigadier.arguments.*
+import com.mojang.brigadier.arguments.ArgumentType
+import net.minecraft.commands.arguments.*
 import net.minecraft.ChatFormatting
 import net.minecraft.commands.CommandBuildContext
 import net.minecraft.commands.arguments.*
@@ -28,12 +29,12 @@ object ArgumentTypeUtils {
      */
     inline fun <reified T> fromReifiedType(context: CommandBuildContext): ArgumentType<T> {
         val type = when (T::class) {
-            Boolean::class -> BoolArgumentType.bool()
-            Int::class -> IntegerArgumentType.integer()
-            Long::class -> LongArgumentType.longArg()
-            Float::class -> FloatArgumentType.floatArg()
-            Double::class -> DoubleArgumentType.doubleArg()
-            String::class -> StringArgumentType.string()
+            Boolean::class -> BoolArgument.bool()
+            Int::class -> IntegerArgument.integer()
+            Long::class -> LongArgument.longArg()
+            Float::class -> FloatArgument.floatArg()
+            Double::class -> DoubleArgument.doubleArg()
+            String::class -> StringArgument.string()
 
             UUID::class -> UuidArgument.uuid()
 

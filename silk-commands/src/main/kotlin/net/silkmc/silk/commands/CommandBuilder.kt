@@ -20,11 +20,13 @@ import net.fabricmc.api.EnvType
 import net.fabricmc.api.Environment
 import net.minecraft.commands.CommandBuildContext
 import net.minecraft.commands.CommandSourceStack
-import net.minecraft.commands.SharedSuggestionProvider
+import net.minecraft.commands.SuggestionContext
 import net.minecraft.server.permissions.Permission
 import net.minecraft.server.permissions.PermissionLevel
 import net.silkmc.silk.commands.DslAnnotations.TopLevel.NodeDsl
 import net.silkmc.silk.commands.internal.ArgumentTypeUtils
+import net.silkmc.silk.commands.internal.SilkRequirement
+import net.silkmc.silk.commands.internal.SilkSuggestions
 import net.silkmc.silk.commands.registration.setupRegistrationCallback
 import net.silkmc.silk.core.annotations.InternalSilkApi
 import net.silkmc.silk.core.logging.logError
@@ -47,7 +49,7 @@ typealias BrigadierBuilder<Builder> = Builder.(context: CommandBuildContext) -> 
 
 @NodeDsl
 abstract class CommandBuilder<Source, Builder, Node>
-    where Source : SharedSuggestionProvider,
+    where Source : SuggestionContext,
           Builder : ArgumentBuilder<Source, Builder>,
           Node : CommandNode<Source> {
 
@@ -209,7 +211,7 @@ abstract class CommandBuilder<Source, Builder, Node>
      */
     fun requires(predicate: (source: Source) -> Boolean) = this.also {
         brigadierBuilders += {
-            this.requires(this.requirement.and(predicate))
+            this.requires(SilkRequirement(this.requirement.and(predicate)))
         }
     }
 
@@ -262,7 +264,7 @@ abstract class CommandBuilder<Source, Builder, Node>
 class LiteralCommandBuilder<Source>(
     private val name: String,
 ) : CommandBuilder<Source, LiteralArgumentBuilder<Source>, LiteralCommandNode<Source>>()
-    where Source : SharedSuggestionProvider {
+    where Source : SuggestionContext {
 
     override fun createBuilder(context: CommandBuildContext): LiteralArgumentBuilder<Source> =
         LiteralArgumentBuilder.literal(name)
@@ -315,7 +317,7 @@ class ArgumentCommandBuilder<Source, T>(
     private val name: String,
     private val typeProvider: (CommandBuildContext) -> ArgumentType<T>,
 ) : CommandBuilder<Source, RequiredArgumentBuilder<Source, T>, ArgumentCommandNode<Source, T>>()
-    where Source : SharedSuggestionProvider {
+    where Source : SuggestionContext {
 
     override fun createBuilder(context: CommandBuildContext): RequiredArgumentBuilder<Source, T> =
         RequiredArgumentBuilder.argument(name, typeProvider(context))
@@ -325,9 +327,9 @@ class ArgumentCommandBuilder<Source, T>(
         crossinline block: (context: CommandContext<Source>, builder: SuggestionsBuilder) -> CompletableFuture<Suggestions>,
     ): ArgumentCommandBuilder<Source, T> {
         brigadierBuilders += {
-            this.suggests { context, builder ->
+            this.suggests(SilkSuggestions.serverOnly { context, builder ->
                 block(context, builder)
-            }
+            })
         }
         return this
     }
@@ -496,7 +498,7 @@ class ArgumentCommandBuilder<Source, T>(
 class RegistrableCommand<Source>(
     @property:InternalSilkApi
     val commandBuilder: LiteralCommandBuilder<Source>,
-) where Source : SharedSuggestionProvider
+) where Source : SuggestionContext
 
 /**
  * Creates a new command. Opens a [LiteralCommandBuilder].

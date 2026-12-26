@@ -1,0 +1,38 @@
+name: Build for 26.4.1
+on:
+  push:
+    branches: [port-26.4.1]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "25"
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Build
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          ./gradlew :silk-all:build -x test --continue --stacktrace 2>&1 | tee build.log
+      - name: Upload the mod
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: silk-26.4.1
+          path: silk-all/build/libs/silk-all-*.jar
+      - name: Save the build log
+        if: always()
+        run: |
+          cp build.log /tmp/build.log
+          git checkout --orphan build-log
+          git rm -rfq --cached .
+          cp /tmp/build.log build.log
+          git add -f build.log
+          git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Log for ${GITHUB_SHA}: ${{ job.status }}"
+          git push -qf origin build-log
