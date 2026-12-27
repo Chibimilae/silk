@@ -1,0 +1,442 @@
+VERSIONS me/shedaniel/cloth/cloth-config-fabric: 12.0.113 11.0.97 4.14.53 4.11.17 15.0.128 9.0.92 
+VERSIONS com/terraformersmc/modmenu: 21.0.3 20.0.5 18.1.0-beta.2 17.1.0-beta.2 22.0.0-rc.2 22.0.0-rc.3 
+minecraft_version=26.4.1
+loader_version=0.20.1
+loom_version=1.19-SNAPSHOT
+mod_version=26.4.1
+fabric_version=0.170.1+26.4.1
+modmenu_version=22.0.0-rc.3
+cloth_config_version=26.4.173
+Downloading https://services.gradle.org/distributions/gradle-9.8.0-bin.zip
+..............10%..............20%...............30%..............40%...............50%..............60%...............70%..............80%...............90%..............100%
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/home/runner/.gradle/wrapper/dists/gradle-9.8.0-bin/3m7h6ceboy5k31n8kzwzuxssm/gradle-9.8.0/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+
+Welcome to Gradle 9.8.0!
+
+Here are the highlights of this release:
+ - Java 27 support
+ - Maven mirror settings reuse
+ - Linked problem locations in build output
+
+For more details see https://docs.gradle.org/9.8.0/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :
+Fabric Loom: 1.19.7
+
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :processIncludeJars
+> Task :jar
+> Task :sourcesJar
+> Task :assemble
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :test
+
+Gradle Test Executor 1 STANDARD_OUT
+    [17:04:59] [INFO] [FabricLoader/GameProvider]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+    [17:04:59] [INFO] [FabricLoader/Mappings]: Mappings not present!
+    [17:04:59] [INFO] [FabricLoader/]: Loading 57 mods:
+    	- cloth-basic-math 0.6.1
+    	- cloth-config 26.4.173
+    	- fabric-advancement-api-v1 1.0.12+d014d2f6ed
+    	- fabric-api 0.170.1+26.4.1
+    	- fabric-api-base 2.2.0+d014d2f6ed
+    	- fabric-api-lookup-api-v1 2.0.32+d014d2f6ed
+    	- fabric-biome-api-v1 20.2.12+d014d2f6ed
+    	- fabric-block-api-v1 3.2.1+d014d2f6ed
+    	- fabric-block-getter-api-v2 2.0.16+d014d2f6ed
+    	- fabric-client-gametest-api-v1 6.1.0+ded5a592ed
+    	- fabric-command-api-v2 4.0.6+d014d2f6ed
+    	- fabric-content-registries-v0 16.0.3+d014d2f6ed
+    	- fabric-convention-tags-v2 4.12.6+a5185b5eed
+    	- fabric-crash-report-info-v1 1.0.12+d014d2f6ed
+    	- fabric-creative-tab-api-v1 5.0.33+d014d2f6ed
+    	- fabric-data-attachment-api-v1 2.2.56+d014d2f6ed
+    	- fabric-data-generation-api-v1 28.0.18+a5185b5eed
+    	- fabric-debug-api-v1 1.0.13+d014d2f6ed
+    	- fabric-dimensions-v1 5.1.30+d014d2f6ed
+    	- fabric-entity-events-v1 6.0.12+d014d2f6ed
+    	- fabric-events-interaction-v0 5.3.24+d014d2f6ed
+    	- fabric-game-rule-api-v1 5.0.5+d014d2f6ed
+    	- fabric-gametest-api-v1 4.0.57+d014d2f6ed
+    	- fabric-item-api-v1 15.0.7+d014d2f6ed
+    	- fabric-key-mapping-api-v1 2.1.5+d014d2f6ed
+    	- fabric-lifecycle-events-v1 4.1.16+d014d2f6ed
+    	- fabric-loot-api-v3 4.0.20+d014d2f6ed
+    	- fabric-menu-api-v1 2.0.51+d014d2f6ed
+    	- fabric-message-api-v1 7.1.5+d014d2f6ed
+    	- fabric-mod-protocol-api-v1 1.0.7+d014d2f6ed
+    	- fabric-model-loading-api-v1 8.1.7+d014d2f6ed
+    	- fabric-networking-api-v1 6.4.11+d014d2f6ed
+    	- fabric-object-builder-api-v1 25.0.21+d014d2f6ed
+    	- fabric-particles-v1 5.0.43+d014d2f6ed
+    	- fabric-permission-api-v1 2.0.7+d014d2f6ed
+    	- fabric-recipe-api-v1 10.0.26+d014d2f6ed
+    	- fabric-registry-sync-v0 8.1.17+67194773ed
+    	- fabric-renderer-api-v1 18.0.6+d014d2f6ed
+    	- fabric-renderer-indigo 10.0.6+d014d2f6ed
+    	- fabric-rendering-fluids-v1 7.0.3+d014d2f6ed
+    	- fabric-rendering-v1 30.0.4+d014d2f6ed
+    	- fabric-resource-conditions-api-v1 7.0.4+d014d2f6ed
+    	- fabric-resource-loader-v0 3.3.37+4fc5413fed
+    	- fabric-resource-loader-v1 3.1.9+d014d2f6ed
+    	- fabric-screen-api-v1 6.0.9+d014d2f6ed
+    	- fabric-serialization-api-v1 2.0.14+d014d2f6ed
+    	- fabric-sound-api-v1 2.0.12+d014d2f6ed
+    	- fabric-tag-api-v1 2.1.21+d014d2f6ed
+    	- fabric-transfer-api-v1 8.0.41+d014d2f6ed
+    	- fabric-transitive-access-wideners-v1 9.0.9+d014d2f6ed
+    	- fabricloader 0.20.1
+    	- holo-utils 26.4.1
+    	- java 25
+    	- minecraft 26.4.1
+    	- mixinextras 0.5.5
+    	- modmenu 22.0.0-rc.3
+    	   \-- placeholder-api 3.2.0+26.3
+    [17:04:59] [INFO] [FabricLoader/Mixin]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/cef8519a91129d0c21fa03bb9378f0e8ca810e5/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+
+MixinAuditTest > allMixinsApply() STANDARD_OUT
+    [17:05:01] [INFO] [FabricLoader/MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.joml.MemUtil$MemUtilUnsafe (file:/home/runner/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.9/438e036486bad66b189bff385dd07dea4f74a146/joml-1.10.9.jar)
+WARNING: Please consider reporting this to the maintainers of class org.joml.MemUtil$MemUtilUnsafe
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+
+> Task :test
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.DryFoliageColorReloadListener
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.SmithingTransformRecipeBuilder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.CameraEntityRenderState
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.inventory.AbstractRecipeBookScreen
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.item.crafting.RecipeMap
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.RecipeProvider
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.chunk.RenderSectionRegion
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.chunk.LevelChunkSection$1BlockCounter
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.configuration.ServerboundSelectKnownPacks
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.players.PlayerList
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.BrewingRecipeBuilder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.WorldBorderRenderState
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.data.models.ModelProvider
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.Hud
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.worldselection.WorldOpenFlows
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.MultiPlayerGameMode
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.particle.BlockMarker
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.advancements.AdvancementsScreen
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.EntityRenderDispatcher
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.sprite.MaterialBaker
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.RegistryDataCollector$ContentsCollector
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.GuiGraphicsExtractor
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.loot.LootPool
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.brigadier.builder.RequiredArgumentBuilder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.ServerLoginPacketListenerImpl
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.particle.ParticleResources
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.sounds.SoundInstance
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.level.ServerLevel$EntityCallbacks
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.KnownPacksManager
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.loot.LootTable$Builder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.GpuWarnlistManager
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.EntityRenderers
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.resources.RegistryDataLoader
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.CompoundContainer
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.tags.TagAppender$1
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.common.custom.CustomPacketPayload$1
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.components.toasts.AdvancementToast
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.PacketEncoder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.SimpleCookingRecipeBuilder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.SingleVariant
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.brigadier.builder.ArgumentBuilder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.EntityFluidInteraction$Tracker
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientSuggestionContext
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.resources.Resource
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.LevelRenderState
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.ShapedRecipeBuilder
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.packs.TransferableSelectionList$PackEntry
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.CommandSourceStack
+    [17:05:05] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.Options$3
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.state.EntityRenderState$LeashState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.Gui
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.TagValueOutput
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.core.component.DataComponentInitializers$1
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.MouseHandler
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.item.enchantment.EnchantmentHelper
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.ModelManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.ai.behavior.GiveGiftToHero
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.loot.BlockLootSubProvider
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.LightmapRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ServerData
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.ShaderManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.GameRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.fabricmc.fabric.impl.attachment.GlobalAttachmentsImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.advancements.AdvancementTabType
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.resources.ResourceManagerRegistryLoadTask
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.FirstPersonHandsAndItemsRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.language.LanguageManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.advancements.AdvancementTab
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.sounds.SoundManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.EntityFluidInteraction
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.pipeline.RenderPipelines
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientLevel$EntityCallbacks
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.registries.RegistryPatchGenerator
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.model.BlockStateModelWrapper
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.HashCache$ProviderCache
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.Options
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.biome.Climate$Sampler
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.chunk.LevelChunkSection
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.repository.PackRepository
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.SubmitNodeStorage
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.ServerConfigurationPacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.ServerFunctionLibrary
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.repository.BuiltInPackSource
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.data.BlockDataAccessor
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.resources.FileToIdConverter
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.SmithingTrimRecipeBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.PeriodicNotificationManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.TagValueInput
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientChunkCache
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.chat.ChatListener
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.fog.FogData
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.PlayerAdvancements
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.language.ClientLanguage
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.GameRuleCommand
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.tags.TagLoader
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.KeyMapping$Category
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.advancements.Advancement$Builder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.item.CuboidItemModelWrapper
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.item.ItemStackRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.multiplayer.ServerSelectionList$OnlineServerEntry
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.DebugConfigCommand
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.loot.LootPool$Builder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.multipart.MultiPartModel
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.feature.MovingBlockFeatureRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.chunk.RenderRegionCache
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.BlockStateModel$Unbaked
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.tags.TagAppender
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.feature.FeatureRenderDispatcher
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.SuggestionBox
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.WaypointStyleManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.ai.attributes.AttributeSupplier
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.item.crafting.RecipeAccess
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.DataPackCommand
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.BackupConfirmScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.packs.PackSelectionModel
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.SavedDataStorage
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.BundlePacket
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.PlayerRenderState$ItemActivationRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.HelpCommand
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.SplashManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.RegistryDataCollector
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.item.crafting.RecipeManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.tags.TagEntry
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.FluidRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.tags.TagsProvider
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.levelgen.WorldDimensions
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.level.ServerEntity
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.MapRenderState$MapDecorationRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.login.ServerboundCustomQueryAnswerPacket
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.components.SubtitleOverlay
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.Main
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.util.debug.ServerDebugSubscribers
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.chunk.storage.SerializableChunkData
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.RecipeOutput
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.DisconnectedScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.LivingEntityRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.gui.PanoramaRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.data.models.ModelProvider$BlockStateGeneratorCollector
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.advancements.packs.VanillaAdventureAdvancements
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.common.ServerboundCustomPayloadPacket
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.BuiltInBlockModels
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.font.FontManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.MovingBlockRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.core.registries.BuiltInClientRegistries
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.advancements.AdvancementWidget
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.execution.tasks.BuildContexts
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.blaze3d.pipeline.RenderPipeline$Snippet
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.HashCache
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientHandshakePacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.BrewingProvider
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.player.LocalPlayer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.PlayerChunkSender
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.WindowRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.ServerGamePacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.model.Model
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.extract.LevelExtractor
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.OptionInstance
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.render.GuiRenderer$Draw
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.chunk.status.ChunkStatusTasks
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.particle.TerrainParticle
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.DataProvider
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.loot.EntityLootSubProvider
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.ToggleKeyMapping
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.item.enchantment.Enchantment$Builder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientAdvancements
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.core.MappedRegistry$3
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.Connection
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.config.SynchronizeRegistriesTask
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.state.EntityRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.core.MappedRegistry$2
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.tags.BlockItemTagAppender
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.common.ClientboundCustomPayloadPacket
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.registries.RegistriesDatapackGenerator
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.resources.SimpleJsonResourceReloadListener
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.BlockBreakingRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.layers.CapeLayer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.sprite.AtlasManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.ModelBakery$BakingResult
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.HumanoidMobRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.VarInt
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.GrassColorReloadListener
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.execution.CommandQueueEntry
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.Screen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.LevelRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.CloudRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.RecipeProvider$1
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.gametest.framework.GameTestServer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.core.RegistrySynchronization
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen$RuleList
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.OptionsRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.ConnectScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.SubmitNodeCollection
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.SpecialRecipeBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.GameRuleCommand$1
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.player.FirstPersonHandsAndItems
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.ReloadableServerRegistries
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.multipart.MultiPartModel$SharedBakedState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.feature.ItemFeatureRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.level.ChunkHolder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientLevel
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.GameRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.level.ChunkMap
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.StagedVertexBuffer$Draw
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.PacketDecoder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.storage.ValueInput
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.ShapelessRecipeBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.CustomCraftingRecipeBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.components.spectator.SpectatorGui
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.core.MappedRegistry$TagSet$2
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.tags.TagFile
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.TitleScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.core.RegistryAccess$ImmutableRegistryAccess
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.inventory.HangingSignEditScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientRecipeContainer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.debug.DebugOptionsScreen$OptionList
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.resources.SimpleReloadInstance
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.PlayerRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.texture.TextureManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.texture.SpriteLoader$Preparations
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.BlockModelRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.level.ChunkMap$TrackedEntity
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.pathfinder.PathfindingContext
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.entity.PersistentEntitySectionManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.FoliageColorReloadListener
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.model.geom.ModelLayers
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.MapRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.CommandBox
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.blaze3d.vertex.SectionBufferBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.particle.ParticleEngine
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.debug.DebugRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.SkyRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.SingleItemRecipeBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.texture.TextureAtlas
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.FluidStateModelSet
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.CameraRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.ServerCommonPacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.repository.Pack
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.WeatherRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.data.EntityDataAccessor
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.network.ServerHandshakePacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.render.GuiRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.BlockModelLighter
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.pathfinder.WalkNodeEvaluator
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.data.recipes.TransmuteRecipeBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.ParticlesRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.chunk.ImposterProtoChunk
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.model.geom.ModelPart
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.ModelBlockRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.ModelBakery
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.Commands
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.KeyboardHandler
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.debug.DebugOptionsScreen$OptionEntry
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.gui.GuiRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.ai.attributes.DefaultAttributes
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.EquipmentAssetManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.ai.attributes.AttributeSupplier$Builder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientConfigurationPacketListenerImpl
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.blaze3d.pipeline.RenderPipeline$Builder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.blaze3d.pipeline.RenderPipeline
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ServerStatusPinger$1
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.util.ParticleUtils
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.level.levelgen.RandomState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.fog.FogRenderer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.state.level.BlockOutlineRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.inventory.SignEditScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen$RuleList$1
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.ReloadableServerResources
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.model.geom.LayerDefinitions
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.blockentity.BlockEntityRenderDispatcher
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.chunk.SectionCompiler
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.tags.TagBuilder
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.data.models.ModelProvider$ItemInfoCollector
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.packs.resources.MultiPackResourceManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.sounds.SoundEngine
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientPacketListener
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.cuboid.CuboidModel
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.multiplayer.ClientDebugSubscriber
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.dedicated.ServerWatchdog
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.item.ItemStackRenderState$LayerRenderState
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.Minecraft
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.OrderedSubmitNodeCollector
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.model.SimpleModelWrapper
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.gui.screens.PauseScreen
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.WeightedVariants
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.world.entity.ai.behavior.WorkAtComposter
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.commands.ServerPlayerSuggestionContext
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.resources.palette.PalettedTextureManager
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.BlockStateModel
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.resources.RegistryLoadTask$PendingRegistration
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.commands.EnchantCommand
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.dedicated.DedicatedServerProperties
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.level.ServerPlayerGameMode
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.server.WorldLoader
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.BlockStateModelSet
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.color.block.BlockColors
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class com.mojang.brigadier.context.ContextChain
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.KeyMapping
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.codec.IdDispatchCodec
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.client.renderer.block.dispatch.BlockStateModelPart
+    [17:05:06] [INFO] [FabricLoader/Mixin/audit]: Force-loading class net.minecraft.network.protocol.login.ClientboundCustomQueryPacket
+
+MixinAuditTest > allMixinsApply() PASSED
+
+> Task :validateAccessWidener NO-SOURCE
+> Task :check
+> Task :build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798391062769.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/silk/silk/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.8.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 52s
+7 actionable tasks: 7 executed
