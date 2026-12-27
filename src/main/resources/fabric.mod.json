@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "holo-utils",
+	"version": "${version}",
+	"name": "Holo Utils",
+	"description": "Good utilities",
+	"authors": [
+		"kronii's cat tower resident"
+	],
+	"contact": {
+		"homepage": "https://github.com/kyle-98",
+		"sources": "https://github.com/kyle-98/holo-utils"
+	},
+	"license": "LGPL-3.0-only",
+	"icon": "assets/holo-utils/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.poggers.HoloUtils"
+		],
+		"modmenu": [
+			"com.poggers.config.holoutils.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"holo-utils.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*",
+		"cloth-config": ">=26.4"
+	}
+}

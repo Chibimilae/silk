@@ -1,0 +1,37 @@
+name: Build No Fog + FullBright
+on:
+  push:
+    branches: [nofog-fullbright-26.4.1]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: "25" }
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Build and test
+        run: |
+          set -o pipefail
+          chmod +x gradlew
+          for a in me/shedaniel/cloth/cloth-config-fabric@https://maven.shedaniel.me com/terraformersmc/modmenu@https://maven.terraformersmc.com/releases; do
+            echo "VERSIONS ${a%@*}: $(curl -sL ${a#*@}/${a%@*}/maven-metadata.xml | grep -oE '<version>[^<]+' | cut -d'>' -f2 | tail -6 | tr '\n' ' ')" | tee -a build.log
+          done
+          cc=$(curl -sL https://maven.shedaniel.me/me/shedaniel/cloth/cloth-config-fabric/maven-metadata.xml | grep -oE '<version>26\.4[^<]*' | cut -d'>' -f2 | tail -1)
+          mm=$(curl -sL https://maven.terraformersmc.com/releases/com/terraformersmc/modmenu/maven-metadata.xml | grep -oE '<version>2[2-9]\.[^<]*' | cut -d'>' -f2 | tail -1)
+          [ -n "$cc" ] && sed -i "s/^cloth_config_version=.*/cloth_config_version=$cc/" gradle.properties
+          [ -n "$mm" ] && sed -i "s/^modmenu_version=.*/modmenu_version=$mm/" gradle.properties
+          grep version gradle.properties | tee -a build.log
+          ./gradlew build --stacktrace 2>&1 | tee -a build.log
+      - name: Save log and jar
+        if: always()
+        run: |
+          mkdir -p /tmp/out && cp build.log /tmp/out/ && cp build/libs/*.jar /tmp/out/ 2>/dev/null || true
+          git checkout -f --orphan nofog-build-log
+          git rm -rfq --cached .
+          cp /tmp/out/* .
+          git add -f build.log *.jar 2>/dev/null || git add -f build.log
+          git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Log for ${GITHUB_SHA}: ${{ job.status }}"
+          git push -qf origin nofog-build-log
