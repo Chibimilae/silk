@@ -29,6 +29,7 @@ public class FogRendererMixin {
             DeltaTracker deltaTracker,
             float darkenWorldAmount,
             ClientLevel level,
+            boolean extraFlag,
             CallbackInfoReturnable<FogData> cir
     ) {
         if (!FogUtils.shouldRemoveFog(level)) {
